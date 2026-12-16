@@ -5,6 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-12-16
+
+### 🧱 Compatibility
+
+↻ **Changed** — Updated for Minecraft 1.20.1, Forge 47.4.28, TaCZ 1.2.0-hotfix2, and First Aid 1.20.1-1.1.
+
+### 🎯 Combat & Hitboxes
+
+✦ **New** — Press F3+B to display 3D body-part hitboxes in debug view.
+
+✓ **Fixed** — Bullet raycasts now match exact 3D body-part hitboxes, including while prone or crawling.
+
+✓ **Fixed** — Bullets now respect TaCZ 1.2.0 damage-ignore rules and team friendly-fire settings.
+
+✓ **Fixed** — Limb damage spillover now respects First Aid friendly-mode protection instead of draining the torso below 1 HP.
+
+✓ **Fixed** — Bullet and explosion damage now fires standard Forge damage events so other mods react consistently.
+
+### 🛡️ Armor & Mods
+
+✦ **New** — Added compatibility with LesRaisins Armor (LRarmor) 0.1.4.4, including per-slot armor protection and Defender/Medic suit effects.
+
 ## [1.0.1] - 2026-10-26
 
 - Взрывы передают фактический центр из Forge ExplosionEvent.Detonate в алгоритм распределения First Aid.

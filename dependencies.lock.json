@@ -7,10 +7,22 @@
       "hash": "614e6f36bf1ef441446901710ed6512cb0d3878857d3b5a3bf707e50a26f53505af7330df7a4aa7b4d6efece80ae3cb34fbad549ed28986a755389bdef0538a9"
     },
     {
-      "path": ".cache/deps/tacz-1.20.1-1.1.8-hotfix.jar",
-      "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/yOVIzIJR/tacz-1.20.1-1.1.8-hotfix.jar",
+      "path": ".cache/deps/tacz-forge-1.20.1-1.2.0-hotfix2.jar",
+      "url": "https://cdn.modrinth.com/data/SzzJttH8/versions/AZ6eoM0j/tacz-forge-1.20.1-1.2.0-hotfix2.jar",
       "algorithm": "SHA512",
-      "hash": "bf35bd51dfe39fdffc3f4f7b6695e85348b64807e2977bca813decdfbe4c2d7cd5e15c437e42a012aaa067e271b02cd92f3d32e4fa08d36fedc141e668a115c6"
+      "hash": "1b44bcf7a6ffd6d2b4b48c2933ae0c290c5c6f127a7b92d6496f934daf1681cfd4d96b050b7632aa07a283e3aa10dc5f70b0e0f35e1f830f511b9a4643a9d81f"
+    },
+    {
+      "path": ".cache/deps/lrarmor-1.20.1-0.1.4.4.jar",
+      "url": "https://cdn.modrinth.com/data/iSupMfXz/versions/ATTGMqiB/lrarmor-1.20.1-0.1.4.4.jar",
+      "algorithm": "SHA512",
+      "hash": "ffe25c5d8340e358c5fa5556f1d7e3a0ad1fa8ece9a37a94129e27281ba632b10a77e5615b65b2f2952f8d5bbc4e1a77915b310fadc35ade919ddef014be5cfb"
+    },
+    {
+      "path": ".cache/deps/geckolib-forge-1.20.1-4.8.4.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/aC5KMoNg/geckolib-forge-1.20.1-4.8.4.jar",
+      "algorithm": "SHA512",
+      "hash": "443a321a293e3cb92fbbc3c97a38b179a45d1db703cd7bdb123270a9e04e7b7d67d5b06cd8e77a6d4d9139e033e901b9660cccf53ad5f9beaae6d06eae68febf"
     }
   ],
   "jdk": {

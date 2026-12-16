@@ -15,6 +15,7 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.Vec3;
+import net.minecraftforge.common.ForgeHooks;
 import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.event.level.ExplosionEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -125,6 +126,9 @@ public class ExplosionDistributor implements IDamageDistributionAlgorithm {
 
         // Apply enchantment modifiers
         currentDamage = ArmorUtils.applyEnchantmentModifiers(player, armorSlot, source, currentDamage);
+        if (currentDamage > 0F) {
+            currentDamage = ForgeHooks.onLivingDamage(player, source, currentDamage);
+        }
         if (currentDamage <= 0F) {
             return;
         }

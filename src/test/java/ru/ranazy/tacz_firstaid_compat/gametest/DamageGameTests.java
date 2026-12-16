@@ -1,4 +1,6 @@
-package ru.ranazy.tacz_firstaid_compat;
+package ru.ranazy.tacz_firstaid_compat.gametest;
+
+import ru.ranazy.tacz_firstaid_compat.TaCZFirstAidCompat;
 
 import com.mojang.authlib.GameProfile;
 import com.tacz.guns.entity.EntityKineticBullet;
@@ -140,7 +142,7 @@ public final class DamageGameTests {
                 .getHolderOrThrow(piercing ? ModDamageTypes.BULLET_IGNORE_ARMOR : ModDamageTypes.BULLET), bullet);
     }
 
-    private static ServerPlayer createPlayer(GameTestHelper helper) {
+    static ServerPlayer createPlayer(GameTestHelper helper) {
         ServerPlayer player = new ServerPlayer(helper.getLevel().getServer(), helper.getLevel(),
                 new GameProfile(UUID.randomUUID(), "CompatTest"));
         // Подменяется только сеть: урон и модель здоровья обрабатывают настоящие моды.
@@ -155,7 +157,7 @@ public final class DamageGameTests {
         return player;
     }
 
-    private static void assertHealth(GameTestHelper helper, AbstractPlayerDamageModel model,
+    static void assertHealth(GameTestHelper helper, AbstractPlayerDamageModel model,
                                      EnumPlayerPart part, float expected) {
         float actual = model.getFromEnum(part).currentHealth;
         helper.assertTrue(Math.abs(actual - expected) < 0.001f,

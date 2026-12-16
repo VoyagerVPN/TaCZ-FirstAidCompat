@@ -32,7 +32,7 @@ side="BOTH"
 [[dependencies.tacz_firstaid_compat]]
 modId="tacz"
 mandatory=true
-versionRange="[1.1.7,)"
+versionRange="[1.2.0,)"
 ordering="AFTER"
 side="BOTH"
 

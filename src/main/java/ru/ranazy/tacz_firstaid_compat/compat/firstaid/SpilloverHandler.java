@@ -1,6 +1,7 @@
 package ru.ranazy.tacz_firstaid_compat.compat.firstaid;
 
 import ichttt.mods.firstaid.FirstAid;
+import ichttt.mods.firstaid.FirstAidConfig;
 import ichttt.mods.firstaid.api.damagesystem.AbstractDamageablePart;
 import ichttt.mods.firstaid.api.damagesystem.AbstractPlayerDamageModel;
 import ichttt.mods.firstaid.api.enums.EnumPlayerPart;
@@ -55,7 +56,8 @@ public class SpilloverHandler {
         }
 
         AbstractDamageablePart bodyPart = damageModel.getFromEnum(EnumPlayerPart.BODY);
-        bodyPart.damage(spilloverDamage, player, true);
+        float minHealth = (bodyPart.canCauseDeath && FirstAidConfig.SERVER.useFriendlyRandomDistribution.get()) ? 1.0f : 0f;
+        bodyPart.damage(spilloverDamage, player, true, minHealth);
         syncPart(player, damageModel, EnumPlayerPart.BODY);
     }
 
@@ -98,7 +100,8 @@ public class SpilloverHandler {
             return;
         }
         AbstractDamageablePart body = damageModel.getFromEnum(EnumPlayerPart.BODY);
-        body.damage(damage, player, true);
+        float minHealth = (body.canCauseDeath && FirstAidConfig.SERVER.useFriendlyRandomDistribution.get()) ? 1.0f : 0f;
+        body.damage(damage, player, true, minHealth);
         syncPart(player, damageModel, EnumPlayerPart.BODY);
     }
 
